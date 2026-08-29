@@ -3,3 +3,4 @@
 3) Team: 1 developer
 4) Knowledge: angular, basic nodeJs, git, basic sql, basic mongoDB, hostinger
 5) Platform: only web application
+6) Tools and Resources to use: Angular, NodeJs, Git, GitHub, MySQL, Hostinger VPS
